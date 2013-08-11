@@ -3,26 +3,26 @@ Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garry
 
 # Unit Hooks:
 ### Shared:
-OnCreation (int ID)
-OnThink (float Deltatime)
-OnHealthChange (int NewHP)
-OnDamage (int Damage, DamageInstance Cause)
-OnDeath (DamageInstance Cause)
-OnActionStart (ActionInstance)
-OnActionAbort (ActionInstance)
-OnActionFinished (ActionInstance)
-OnActionState (ActionInstance, str State, list Data) //Currently only Serversided
-OnServerUpdate (Dict Attributes)
-OnGroupChange (GroupInstance New)
-OnMove (Tuple Position)
-OnMoveStop (Tuple Position)
-OnConvertStart (UnitInstance Converter)
-OnConverted (UnitInstance Converter)
+* OnCreation (int ID)
+* OnThink (float Deltatime)
+* OnHealthChange (int NewHP)
+* OnDamage (int Damage, DamageInstance Cause)
+* OnDeath (DamageInstance Cause)
+* OnActionStart (ActionInstance)
+* OnActionAbort (ActionInstance)
+* OnActionFinished (ActionInstance)
+* OnActionState (ActionInstance, str State, list Data) //Currently only Serversided
+* OnServerUpdate (Dict Attributes)
+* OnGroupChange (GroupInstance New)
+* OnMove (Tuple Position)
+* OnMoveStop (Tuple Position)
+* OnConvertStart (UnitInstance Converter)
+* OnConverted (UnitInstance Converter)
 
 ### Client:
-OnMoveEffectStart (Str MoveEffectName)
-OnMoveEffectDone (Str MoveEffectName)
-OnSelected ()
-OnDeselected ()
+* OnMoveEffectStart (Str MoveEffectName)
+* OnMoveEffectDone (Str MoveEffectName)
+* OnSelected ()
+* OnDeselected ()
 
-# Server:
+### Server:
