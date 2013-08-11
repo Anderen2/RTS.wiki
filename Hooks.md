@@ -1,8 +1,8 @@
 All the availible Event Hooks is listed below here
 Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index64f4.html
 
-## Unit Hooks:
-# Shared:
+# Unit Hooks:
+### Shared:
 OnCreation (int ID)
 OnThink (float Deltatime)
 OnHealthChange (int NewHP)
@@ -19,7 +19,7 @@ OnMoveStop (Tuple Position)
 OnConvertStart (UnitInstance Converter)
 OnConverted (UnitInstance Converter)
 
-# Client:
+### Client:
 OnMoveEffectStart (Str MoveEffectName)
 OnMoveEffectDone (Str MoveEffectName)
 OnSelected ()
