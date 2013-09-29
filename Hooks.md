@@ -28,3 +28,13 @@ Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garry
 * OnDeselected ()
 
 ### Server:
+
+## Input (renderio)
+### Client:
+* OnMousePressed (Int Key, Tuple Pos)
+* OnMouseReleased (Int Key, Tuple Pos)
+* OnMouseMove (Tuple Pos)
+* OnKeyPressed (Int Key)
+* OnKeyReleased (Int Key)
+* OnMouseStateChanged (Int State)
+* OnKeyStateChanged (Int State)
