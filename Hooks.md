@@ -29,6 +29,16 @@ Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garry
 
 ### Server:
 
+## Steering (steering)
+### Shared:
+* OnPathStart (List Path)
+* OnPathAdded (Tuple Pos)
+* OnPathNext (Tuple Pos)
+* OnPathEnd (None None) [Will be last path later]
+* OnStep (Int Delta)
+* OnBreaking (Vector3D Velocity)
+* OnStop (Vector3D Velocity)
+
 ## Input (renderio)
 ### Client:
 * OnMousePressed (Int Key, Tuple Pos)
