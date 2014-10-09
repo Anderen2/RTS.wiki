@@ -54,3 +54,7 @@ Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garry
 * OnMove (Tuple Pos)
 * OnRotate (Tuple mousepos)
 * OnSetPos (Tuple NewPos, Tuple OldPos)
+
+## Render (render)
+### Client:
+* OnRenderFrame (Int Deltatime)
