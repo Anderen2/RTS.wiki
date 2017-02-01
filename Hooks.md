@@ -1,6 +1,3 @@
-All the availible Event Hooks is listed below here   
-Don't know what a hook is? See: http://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index64f4.html
-
 # Hooks:
 
 ## Unit
